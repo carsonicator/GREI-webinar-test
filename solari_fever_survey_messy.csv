@@ -1,0 +1,151 @@
+ID,AGE,SEX,dt_onset,sx_fever,sx_cough,sx_sob,sx_fatigue,test_res,vax_status,hosp,outcome,notes
+1,82,M,02-Mar-2025,1,N,N,N,NEG,NO,N,Recovered,household contact positive
+2,55,M,03/02/2025,N,N,,,POS,yes,N,recovered,n/a
+3,29,2,2025-04-07,Y,N,0,1,pos,No,N,Deceased,
+4,12,2,2025-03-07,1,,1,Y,,yes,Y,,
+5,71,1,10-Apr-2025,1,,N,Y,POS,NO,N,Deceased,
+6,30,M,2025-03-25,0,1,N,1,neg,No,,Recovered,household contact positive
+7,82,F,04-Apr-2025,N,N,0,0,pos,NO,N,Hospitalized,
+8,42,M,03/15/2025,1,0,1,Y,Negative,yes,,Hospitalized,
+9,64,2,2025-04-11,N,1,N,N,pos,NO,N,,household contact positive
+10,52,1,03/15/2025,,0,Y,Y,NEG,No,N,,household contact positive
+11,9,2,25-Mar-2025,0,,1,,POS,NO,Y,recovered,follow up needed
+12,83,1,2025-03-08,0,N,0,Y,pos,yes,N,recovered,
+13,81,1,10-Apr-2025,,N,N,1,Positive,yes,N,Recovered,household contact positive
+14,42,2,03/02/2025,1,1,N,Y,Negative,yes,Y,Recovered,
+15,63,M,04/04/2025,N,0,,N,pos,yes,N,,pt reports fatigue x3 days
+16,70,F,2025-04-15,0,1,0,,,Yes,N,Hospitalized,
+17,44,M,07-Apr-2025,N,,N,Y,NEG,NO,Y,Hospitalized,
+18,5,1,05-Mar-2025,N,1,0,N,Positive,NO,N,recovered,unsure of onset date
+19,32,2,03/27/2025,Y,Y,0,1,Pending,,Y,Recovered,
+20,84,M,2025-03-04,y,1,Y,N,Negative,No,N,,
+21,55,F,2025-03-18,N,Y,0,,NEG,Yes,N,Recovered,
+22,31,F,2025-03-27,0,N,0,Y,Positive,,Y,,follow up needed
+23,59,1,28-Mar-2025,y,,0,N,Negative,Unknown,N,Recovered,household contact positive
+24,70,M,03/21/2025,Y,,0,,Positive,Yes,N,Recovered,
+25,9,,05-Mar-2025,N,0,Y,,Negative,yes,N,Recovered,household contact positive
+26,11,2,12-Apr-2025,,,1,1,Negative,NO,,Hospitalized,follow up needed
+27,51,F,12-Apr-2025,1,0,1,Y,POS,,N,recovered,
+28,10,,14-Mar-2025,1,N,1,Y,Negative,Unknown,,Hospitalized,unsure of onset date
+29,70,1,09-Apr-2025,,Y,,1,NEG,No,,Recovered,
+30,71,F,2025-03-18,,N,1,N,pos,yes,Y,Deceased,
+31,12,2,03/18/2025,Y,1,N,1,Positive,NO,Y,recovered,
+32,55,,03/01/2025,Y,N,,Y,neg,yes,N,Hospitalized,n/a
+33,17,M,2025-03-20,Y,1,N,N,NEG,Unknown,N,,household contact positive
+34,20,F,03/11/2025,0,Y,N,1,Pending,NO,N,Deceased,
+35,14,2,2025-03-03,N,N,0,1,pos,No,N,Recovered,
+36,25,2,2025-03-22,Y,1,1,,Pending,NO,N,Deceased,
+36,15,1,12-Mar-2025,1,Y,Y,,Pending,Unknown,,,household contact positive
+38,66,M,25-Mar-2025,N,1,Y,0,POS,yes,N,Hospitalized,see nurse note
+39,56,M,2025-04-12,,1,Y,1,pos,NO,Y,Deceased,n/a
+40,38,,03/09/2025,0,0,N,,pos,,N,Recovered,follow up needed
+41,37,F,28-Mar-2025,,1,0,0,,NO,N,recovered,unsure of onset date
+42,22,M,19-Mar-2025,y,,1,Y,Negative,NO,,Hospitalized,pt reports fatigue x3 days
+43,19,M,03/03/2025,0,,Y,0,Pending,NO,N,Hospitalized,
+44,50,2,03/26/2025,N,Y,Y,0,Negative,No,N,,
+45,72,F,2025-03-08,N,0,,,neg,,N,recovered,n/a
+46,71,2,11-Mar-2025,0,0,1,N,pos,yes,Y,Hospitalized,follow up needed
+47,57,M,2025-04-15,N,1,1,1,NEG,No,N,Hospitalized,n/a
+48,89,F,04/15/2025,Y,0,0,1,,,Y,Hospitalized,n/a
+49,50,,04/14/2025,,0,0,Y,neg,Unknown,Y,,traveled recently
+50,70,,2025-03-15,N,1,0,0,POS,,,,
+51,22,2,09-Mar-2025,,Y,0,,POS,Yes,Y,Hospitalized,unsure of onset date
+52,24,M,2025-03-17,1,N,0,1,neg,,,,follow up needed
+53,11,2,02-Mar-2025,,Y,1,N,NEG,NO,Y,Recovered,pt reports fatigue x3 days
+54,26,M,04/09/2025,N,N,0,Y,Negative,,,Deceased,
+55,78,,04/15/2025,N,1,Y,,POS,Unknown,N,,n/a
+56,26,M,07-Apr-2025,y,N,Y,1,NEG,yes,Y,Deceased,traveled recently
+57,55,1,05-Mar-2025,y,1,Y,0,,Yes,Y,Deceased,
+58,59,F,03/28/2025,y,,1,,,,Y,recovered,follow up needed
+59,42,F,2025-03-06,0,N,0,,Pending,Unknown,Y,,see nurse note
+60,24,2,2025-03-14,1,1,1,,pos,yes,Y,recovered,pt reports fatigue x3 days
+61,11,F,2025-03-27,,N,0,0,,Yes,Y,Deceased,pt reports fatigue x3 days
+62,52,F,20-Mar-2025,,1,0,,neg,,N,Deceased,see nurse note
+63,59,1,2025-03-20,N,Y,N,1,NEG,NO,N,Hospitalized,pt reports fatigue x3 days
+64,28,2,18-Mar-2025,,,,1,NEG,No,,Hospitalized,see nurse note
+65,23,1,01-Mar-2025,,N,1,Y,POS,yes,,Hospitalized,
+66,63,M,01-Mar-2025,1,0,0,0,neg,No,Y,Deceased,unsure of onset date
+67,15,M,2025-03-26,Y,,Y,N,Positive,yes,,Recovered,pt reports fatigue x3 days
+68,16,,27-Mar-2025,,,N,,Pending,,Y,Deceased,household contact positive
+69,55,1,06-Apr-2025,Y,,Y,N,Negative,Unknown,Y,Hospitalized,pt reports fatigue x3 days
+70,23,,03/05/2025,Y,0,0,,,Unknown,Y,Hospitalized,follow up needed
+71,37,2,05-Mar-2025,N,1,,N,Pending,Yes,N,Hospitalized,
+72,20,1,03/10/2025,Y,N,1,,pos,,Y,,
+73,39,2,18-Mar-2025,,0,0,Y,POS,,,recovered,follow up needed
+74,4,M,15-Mar-2025,,,Y,1,POS,No,Y,recovered,
+75,57,1,12-Mar-2025,0,0,Y,0,neg,,,Deceased,
+76,14,F,2025-03-22,y,0,1,0,POS,,Y,Deceased,follow up needed
+77,42,M,26-Mar-2025,Y,,0,0,POS,No,N,Deceased,household contact positive
+78,64,2,03/04/2025,1,,N,1,,NO,Y,Recovered,
+79,81,,16-Mar-2025,N,1,,Y,Pending,Yes,N,Recovered,unsure of onset date
+80,16,F,01-Apr-2025,1,,1,0,,,N,,traveled recently
+81,19,2,13-Mar-2025,,N,Y,1,Pending,Unknown,N,Deceased,
+82,37,1,07-Apr-2025,y,0,N,0,,Unknown,,recovered,traveled recently
+83,49,2,03/21/2025,y,N,,0,Negative,,Y,Deceased,
+84,61,2,25-Mar-2025,y,N,0,Y,Positive,yes,N,Deceased,
+85,57,M,2025-04-03,Y,N,0,N,NEG,,,Deceased,household contact positive
+86,89,2,04/11/2025,1,,0,1,,yes,Y,recovered,
+87,31,1,15-Mar-2025,Y,0,Y,Y,,No,,Recovered,
+87,42,M,2025-03-19,1,0,N,N,Pending,yes,N,Hospitalized,
+89,11,,25-Mar-2025,y,N,0,,Positive,No,Y,Deceased,unsure of onset date
+90,33,M,2025-03-30,y,,N,Y,,Unknown,N,Deceased,
+91,55,1,2025-03-30,N,0,0,Y,Negative,,N,Deceased,household contact positive
+92,38,1,02-Mar-2025,0,1,Y,,POS,yes,Y,Deceased,pt reports fatigue x3 days
+93,78,1,15-Mar-2025,N,,1,N,NEG,NO,Y,Deceased,unsure of onset date
+94,5,,24-Mar-2025,N,Y,1,1,Pending,No,N,Hospitalized,traveled recently
+95,47,,2025-04-02,N,1,0,1,neg,Yes,Y,Recovered,
+96,29,2,2025-04-05,Y,0,Y,1,NEG,,,Deceased,household contact positive
+97,49,1,07-Mar-2025,N,0,Y,,neg,yes,N,Recovered,
+98,60,1,2025-04-11,Y,N,Y,Y,pos,,Y,Recovered,pt reports fatigue x3 days
+99,69,F,2025-03-25,1,,0,,Positive,,Y,,household contact positive
+100,53,1,03-Mar-2025,1,N,0,0,Negative,Unknown,Y,Deceased,traveled recently
+101,83,1,2025-03-04,1,N,Y,0,NEG,NO,N,recovered,
+102,214,1,03/16/2025,,N,Y,,Negative,yes,N,Hospitalized,see nurse note
+103,19,,2025-03-01,N,N,,1,Positive,Yes,Y,Hospitalized,
+104,46,F,2025-04-07,Y,N,1,Y,Positive,NO,Y,recovered,
+105,9,2,2025-03-29,,,Y,0,Negative,yes,Y,recovered,follow up needed
+106,59,M,2025-03-04,0,0,Y,0,,Yes,Y,Deceased,household contact positive
+107,19,M,2025-03-09,,,,1,Pending,yes,N,Deceased,unsure of onset date
+108,65,,03/28/2025,y,Y,,N,Pending,,N,,see nurse note
+109,59,2,27-Mar-2025,Y,1,0,1,pos,Unknown,N,,
+110,12,M,2025-03-06,Y,1,N,,POS,yes,N,recovered,see nurse note
+111,86,M,2025-03-27,y,0,Y,1,pos,Unknown,Y,recovered,traveled recently
+112,28,F,2025-04-12,N,Y,1,,neg,Yes,,recovered,pt reports fatigue x3 days
+113,55,,09-Apr-2025,y,,Y,,pos,Yes,N,Deceased,
+114,40,1,03/23/2025,N,N,,0,NEG,No,Y,Recovered,
+115,68,F,2025-03-25,0,1,N,1,pos,NO,,recovered,household contact positive
+116,11,M,03/10/2025,,Y,Y,1,,NO,Y,,household contact positive
+117,57,2,03/18/2025,,Y,1,0,NEG,Unknown,N,,traveled recently
+118,86,1,03/03/2025,0,,Y,Y,Negative,Unknown,N,Hospitalized,follow up needed
+119,38,1,03/08/2025,0,0,N,N,Pending,yes,N,recovered,traveled recently
+120,86,1,2025-03-05,y,Y,0,Y,,Yes,,recovered,n/a
+121,74,2,15-Apr-2025,0,1,Y,0,POS,Unknown,N,recovered,unsure of onset date
+122,89,1,2025-03-06,Y,N,0,,Pending,yes,Y,,follow up needed
+123,44,F,03/22/2025,Y,,Y,,Negative,Unknown,,Hospitalized,pt reports fatigue x3 days
+124,14,F,03/17/2025,N,,N,Y,Positive,NO,Y,,household contact positive
+125,75,2,13-Apr-2025,y,,1,1,Positive,,Y,,unsure of onset date
+126,81,1,18-Mar-2025,Y,1,,Y,pos,,Y,Recovered,
+127,48,1,05-Mar-2025,Y,,,,Pending,,N,recovered,
+128,6,2,06-Apr-2025,N,1,,0,Positive,Yes,Y,Recovered,see nurse note
+129,11,,04/11/2025,Y,N,0,0,Positive,Unknown,,Deceased,n/a
+130,53,1,13-Apr-2025,Y,1,Y,1,NEG,yes,Y,Deceased,follow up needed
+131,85,,2025-03-10,Y,,N,1,pos,NO,Y,Hospitalized,household contact positive
+132,11,1,2025-04-05,y,1,N,,NEG,NO,Y,recovered,see nurse note
+133,3,1,03/20/2025,N,1,0,N,Negative,No,N,Recovered,follow up needed
+134,13,,04-Apr-2025,,Y,1,,Positive,yes,Y,Hospitalized,
+135,24,,11-Mar-2025,0,Y,0,1,Negative,,N,Deceased,
+136,58,F,04/04/2025,1,0,N,1,,,,,traveled recently
+137,68,2,03/11/2025,,N,1,Y,,Unknown,N,Recovered,
+138,67,M,03/19/2025,N,1,0,,Positive,,Y,Hospitalized,unsure of onset date
+139,45,M,03/27/2025,0,,1,N,Pending,Yes,,Hospitalized,
+140,41,M,15-Apr-2025,1,N,N,Y,pos,,N,,unsure of onset date
+141,79,M,03/06/2025,1,N,N,,Pending,Yes,,Hospitalized,follow up needed
+142,16,M,2025-03-16,y,,0,Y,NEG,,N,recovered,
+143,81,,04/06/2025,y,N,1,0,POS,yes,,Hospitalized,household contact positive
+144,54,F,12-Apr-2025,Y,,1,Y,POS,,Y,Recovered,
+145,50,1,17-Mar-2025,Y,1,Y,1,Negative,NO,Y,recovered,
+146,43,F,2025-03-03,,1,N,0,,NO,N,Hospitalized,
+147,59,M,03/19/2025,Y,N,Y,1,pos,yes,Y,recovered,unsure of onset date
+148,33,M,04/11/2025,1,1,Y,1,pos,Yes,,,n/a
+149,57,2,03/22/2025,0,0,1,,pos,Yes,Y,Recovered,n/a
+150,78,F,2025-04-04,1,Y,Y,1,pos,Unknown,Y,recovered,

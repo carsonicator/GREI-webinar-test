@@ -1,0 +1,149 @@
+respondent_id,age_years,sex,symptom_onset_date,symptom_fever,symptom_cough,symptom_shortness_of_breath,symptom_fatigue,test_result,vaccination_status,hospitalized,clinical_outcome,notes,age_group
+1,82.0,Male,2025-03-02,True,False,False,False,Negative,No,False,Recovered,household contact positive,65+
+2,55.0,Male,2025-03-02,False,False,,,Positive,Yes,False,Recovered,,40-64
+3,29.0,Female,2025-04-07,True,False,False,True,Positive,No,False,Deceased,,18-39
+4,12.0,Female,2025-03-07,True,,True,True,Not reported,Yes,True,Not reported,,0-17
+5,71.0,Male,2025-04-10,True,,False,True,Positive,No,False,Deceased,,65+
+6,30.0,Male,2025-03-25,False,True,False,True,Negative,No,,Recovered,household contact positive,18-39
+7,82.0,Female,2025-04-04,False,False,False,False,Positive,No,False,Hospitalized,,65+
+8,42.0,Male,2025-03-15,True,False,True,True,Negative,Yes,,Hospitalized,,40-64
+9,64.0,Female,2025-04-11,False,True,False,False,Positive,No,False,Not reported,household contact positive,40-64
+10,52.0,Male,2025-03-15,,False,True,True,Negative,No,False,Not reported,household contact positive,40-64
+11,9.0,Female,2025-03-25,False,,True,,Positive,No,True,Recovered,follow up needed,0-17
+12,83.0,Male,2025-03-08,False,False,False,True,Positive,Yes,False,Recovered,,65+
+13,81.0,Male,2025-04-10,,False,False,True,Positive,Yes,False,Recovered,household contact positive,65+
+14,42.0,Female,2025-03-02,True,True,False,True,Negative,Yes,True,Recovered,,40-64
+15,63.0,Male,2025-04-04,False,False,,False,Positive,Yes,False,Not reported,pt reports fatigue x3 days,40-64
+16,70.0,Female,2025-04-15,False,True,False,,Not reported,Yes,False,Hospitalized,,65+
+17,44.0,Male,2025-04-07,False,,False,True,Negative,No,True,Hospitalized,,40-64
+18,5.0,Male,2025-03-05,False,True,False,False,Positive,No,False,Recovered,unsure of onset date,0-17
+19,32.0,Female,2025-03-27,True,True,False,True,Pending,Unknown,True,Recovered,,18-39
+20,84.0,Male,2025-03-04,True,True,True,False,Negative,No,False,Not reported,,65+
+21,55.0,Female,2025-03-18,False,True,False,,Negative,Yes,False,Recovered,,40-64
+22,31.0,Female,2025-03-27,False,False,False,True,Positive,Unknown,True,Not reported,follow up needed,18-39
+23,59.0,Male,2025-03-28,True,,False,False,Negative,Unknown,False,Recovered,household contact positive,40-64
+24,70.0,Male,2025-03-21,True,,False,,Positive,Yes,False,Recovered,,65+
+25,9.0,Unknown,2025-03-05,False,False,True,,Negative,Yes,False,Recovered,household contact positive,0-17
+26,11.0,Female,2025-04-12,,,True,True,Negative,No,,Hospitalized,follow up needed,0-17
+27,51.0,Female,2025-04-12,True,False,True,True,Positive,Unknown,False,Recovered,,40-64
+28,10.0,Unknown,2025-03-14,True,False,True,True,Negative,Unknown,,Hospitalized,unsure of onset date,0-17
+29,70.0,Male,2025-04-09,,True,,True,Negative,No,,Recovered,,65+
+30,71.0,Female,2025-03-18,,False,True,False,Positive,Yes,True,Deceased,,65+
+31,12.0,Female,2025-03-18,True,True,False,True,Positive,No,True,Recovered,,0-17
+32,55.0,Unknown,2025-03-01,True,False,,True,Negative,Yes,False,Hospitalized,,40-64
+33,17.0,Male,2025-03-20,True,True,False,False,Negative,Unknown,False,Not reported,household contact positive,0-17
+34,20.0,Female,2025-03-11,False,True,False,True,Pending,No,False,Deceased,,18-39
+35,14.0,Female,2025-03-03,False,False,False,True,Positive,No,False,Recovered,,0-17
+36,25.0,Female,2025-03-22,True,True,True,,Pending,No,False,Deceased,,18-39
+38,66.0,Male,2025-03-25,False,True,True,False,Positive,Yes,False,Hospitalized,see nurse note,65+
+39,56.0,Male,2025-04-12,,True,True,True,Positive,No,True,Deceased,,40-64
+40,38.0,Unknown,2025-03-09,False,False,False,,Positive,Unknown,False,Recovered,follow up needed,18-39
+41,37.0,Female,2025-03-28,,True,False,False,Not reported,No,False,Recovered,unsure of onset date,18-39
+42,22.0,Male,2025-03-19,True,,True,True,Negative,No,,Hospitalized,pt reports fatigue x3 days,18-39
+43,19.0,Male,2025-03-03,False,,True,False,Pending,No,False,Hospitalized,,18-39
+44,50.0,Female,2025-03-26,False,True,True,False,Negative,No,False,Not reported,,40-64
+45,72.0,Female,2025-03-08,False,False,,,Negative,Unknown,False,Recovered,,65+
+46,71.0,Female,2025-03-11,False,False,True,False,Positive,Yes,True,Hospitalized,follow up needed,65+
+47,57.0,Male,2025-04-15,False,True,True,True,Negative,No,False,Hospitalized,,40-64
+48,89.0,Female,2025-04-15,True,False,False,True,Not reported,Unknown,True,Hospitalized,,65+
+49,50.0,Unknown,2025-04-14,,False,False,True,Negative,Unknown,True,Not reported,traveled recently,40-64
+50,70.0,Unknown,2025-03-15,False,True,False,False,Positive,Unknown,,Not reported,,65+
+51,22.0,Female,2025-03-09,,True,False,,Positive,Yes,True,Hospitalized,unsure of onset date,18-39
+52,24.0,Male,2025-03-17,True,False,False,True,Negative,Unknown,,Not reported,follow up needed,18-39
+53,11.0,Female,2025-03-02,,True,True,False,Negative,No,True,Recovered,pt reports fatigue x3 days,0-17
+54,26.0,Male,2025-04-09,False,False,False,True,Negative,Unknown,,Deceased,,18-39
+55,78.0,Unknown,2025-04-15,False,True,True,,Positive,Unknown,False,Not reported,,65+
+56,26.0,Male,2025-04-07,True,False,True,True,Negative,Yes,True,Deceased,traveled recently,18-39
+57,55.0,Male,2025-03-05,True,True,True,False,Not reported,Yes,True,Deceased,,40-64
+58,59.0,Female,2025-03-28,True,,True,,Not reported,Unknown,True,Recovered,follow up needed,40-64
+59,42.0,Female,2025-03-06,False,False,False,,Pending,Unknown,True,Not reported,see nurse note,40-64
+60,24.0,Female,2025-03-14,True,True,True,,Positive,Yes,True,Recovered,pt reports fatigue x3 days,18-39
+61,11.0,Female,2025-03-27,,False,False,False,Not reported,Yes,True,Deceased,pt reports fatigue x3 days,0-17
+62,52.0,Female,2025-03-20,,True,False,,Negative,Unknown,False,Deceased,see nurse note,40-64
+63,59.0,Male,2025-03-20,False,True,False,True,Negative,No,False,Hospitalized,pt reports fatigue x3 days,40-64
+64,28.0,Female,2025-03-18,,,,True,Negative,No,,Hospitalized,see nurse note,18-39
+65,23.0,Male,2025-03-01,,False,True,True,Positive,Yes,,Hospitalized,,18-39
+66,63.0,Male,2025-03-01,True,False,False,False,Negative,No,True,Deceased,unsure of onset date,40-64
+67,15.0,Male,2025-03-26,True,,True,False,Positive,Yes,,Recovered,pt reports fatigue x3 days,0-17
+68,16.0,Unknown,2025-03-27,,,False,,Pending,Unknown,True,Deceased,household contact positive,0-17
+69,55.0,Male,2025-04-06,True,,True,False,Negative,Unknown,True,Hospitalized,pt reports fatigue x3 days,40-64
+70,23.0,Unknown,2025-03-05,True,False,False,,Not reported,Unknown,True,Hospitalized,follow up needed,18-39
+71,37.0,Female,2025-03-05,False,True,,False,Pending,Yes,False,Hospitalized,,18-39
+72,20.0,Male,2025-03-10,True,False,True,,Positive,Unknown,True,Not reported,,18-39
+73,39.0,Female,2025-03-18,,False,False,True,Positive,Unknown,,Recovered,follow up needed,18-39
+74,4.0,Male,2025-03-15,,,True,True,Positive,No,True,Recovered,,0-17
+75,57.0,Male,2025-03-12,False,False,True,False,Negative,Unknown,,Deceased,,40-64
+76,14.0,Female,2025-03-22,True,False,True,False,Positive,Unknown,True,Deceased,follow up needed,0-17
+77,42.0,Male,2025-03-26,True,,False,False,Positive,No,False,Deceased,household contact positive,40-64
+78,64.0,Female,2025-03-04,True,,False,True,Not reported,No,True,Recovered,,40-64
+79,81.0,Unknown,2025-03-16,False,True,,True,Pending,Yes,False,Recovered,unsure of onset date,65+
+80,16.0,Female,2025-04-01,True,,True,False,Not reported,Unknown,False,Not reported,traveled recently,0-17
+81,19.0,Female,2025-03-13,,False,True,True,Pending,Unknown,False,Deceased,,18-39
+82,37.0,Male,2025-04-07,True,False,False,False,Not reported,Unknown,,Recovered,traveled recently,18-39
+83,49.0,Female,2025-03-21,True,False,,False,Negative,Unknown,True,Deceased,,40-64
+84,61.0,Female,2025-03-25,True,False,False,True,Positive,Yes,False,Deceased,,40-64
+85,57.0,Male,2025-04-03,True,False,False,False,Negative,Unknown,,Deceased,household contact positive,40-64
+86,89.0,Female,2025-04-11,True,,False,True,Not reported,Yes,True,Recovered,,65+
+87,31.0,Male,2025-03-15,True,False,True,True,Not reported,No,,Recovered,,18-39
+89,11.0,Unknown,2025-03-25,True,False,False,,Positive,No,True,Deceased,unsure of onset date,0-17
+90,33.0,Male,2025-03-30,True,,False,True,Not reported,Unknown,False,Deceased,,18-39
+91,55.0,Male,2025-03-30,False,False,False,True,Negative,Unknown,False,Deceased,household contact positive,40-64
+92,38.0,Male,2025-03-02,False,True,True,,Positive,Yes,True,Deceased,pt reports fatigue x3 days,18-39
+93,78.0,Male,2025-03-15,False,,True,False,Negative,No,True,Deceased,unsure of onset date,65+
+94,5.0,Unknown,2025-03-24,False,True,True,True,Pending,No,False,Hospitalized,traveled recently,0-17
+95,47.0,Unknown,2025-04-02,False,True,False,True,Negative,Yes,True,Recovered,,40-64
+96,29.0,Female,2025-04-05,True,False,True,True,Negative,Unknown,,Deceased,household contact positive,18-39
+97,49.0,Male,2025-03-07,False,False,True,,Negative,Yes,False,Recovered,,40-64
+98,60.0,Male,2025-04-11,True,False,True,True,Positive,Unknown,True,Recovered,pt reports fatigue x3 days,40-64
+99,69.0,Female,2025-03-25,True,,False,,Positive,Unknown,True,Not reported,household contact positive,65+
+100,53.0,Male,2025-03-03,True,False,False,False,Negative,Unknown,True,Deceased,traveled recently,40-64
+101,83.0,Male,2025-03-04,True,False,True,False,Negative,No,False,Recovered,,65+
+102,,Male,2025-03-16,,False,True,,Negative,Yes,False,Hospitalized,see nurse note,
+103,19.0,Unknown,2025-03-01,False,False,,True,Positive,Yes,True,Hospitalized,,18-39
+104,46.0,Female,2025-04-07,True,False,True,True,Positive,No,True,Recovered,,40-64
+105,9.0,Female,2025-03-29,,,True,False,Negative,Yes,True,Recovered,follow up needed,0-17
+106,59.0,Male,2025-03-04,False,False,True,False,Not reported,Yes,True,Deceased,household contact positive,40-64
+107,19.0,Male,2025-03-09,,,,True,Pending,Yes,False,Deceased,unsure of onset date,18-39
+108,65.0,Unknown,2025-03-28,True,True,,False,Pending,Unknown,False,Not reported,see nurse note,65+
+109,59.0,Female,2025-03-27,True,True,False,True,Positive,Unknown,False,Not reported,,40-64
+110,12.0,Male,2025-03-06,True,True,False,,Positive,Yes,False,Recovered,see nurse note,0-17
+111,86.0,Male,2025-03-27,True,False,True,True,Positive,Unknown,True,Recovered,traveled recently,65+
+112,28.0,Female,2025-04-12,False,True,True,,Negative,Yes,,Recovered,pt reports fatigue x3 days,18-39
+113,55.0,Unknown,2025-04-09,True,,True,,Positive,Yes,False,Deceased,,40-64
+114,40.0,Male,2025-03-23,False,False,,False,Negative,No,True,Recovered,,40-64
+115,68.0,Female,2025-03-25,False,True,False,True,Positive,No,,Recovered,household contact positive,65+
+116,11.0,Male,2025-03-10,,True,True,True,Not reported,No,True,Not reported,household contact positive,0-17
+117,57.0,Female,2025-03-18,,True,True,False,Negative,Unknown,False,Not reported,traveled recently,40-64
+118,86.0,Male,2025-03-03,False,,True,True,Negative,Unknown,False,Hospitalized,follow up needed,65+
+119,38.0,Male,2025-03-08,False,False,False,False,Pending,Yes,False,Recovered,traveled recently,18-39
+120,86.0,Male,2025-03-05,True,True,False,True,Not reported,Yes,,Recovered,,65+
+121,74.0,Female,2025-04-15,False,True,True,False,Positive,Unknown,False,Recovered,unsure of onset date,65+
+122,89.0,Male,2025-03-06,True,False,False,,Pending,Yes,True,Not reported,follow up needed,65+
+123,44.0,Female,2025-03-22,True,,True,,Negative,Unknown,,Hospitalized,pt reports fatigue x3 days,40-64
+124,14.0,Female,2025-03-17,False,,False,True,Positive,No,True,Not reported,household contact positive,0-17
+125,75.0,Female,2025-04-13,True,,True,True,Positive,Unknown,True,Not reported,unsure of onset date,65+
+126,81.0,Male,2025-03-18,True,True,,True,Positive,Unknown,True,Recovered,,65+
+127,48.0,Male,2025-03-05,True,,,,Pending,Unknown,False,Recovered,,40-64
+128,6.0,Female,2025-04-06,False,True,,False,Positive,Yes,True,Recovered,see nurse note,0-17
+129,11.0,Unknown,2025-04-11,True,False,False,False,Positive,Unknown,,Deceased,,0-17
+130,53.0,Male,2025-04-13,True,True,True,True,Negative,Yes,True,Deceased,follow up needed,40-64
+131,85.0,Unknown,2025-03-10,True,,False,True,Positive,No,True,Hospitalized,household contact positive,65+
+132,11.0,Male,2025-04-05,True,True,False,,Negative,No,True,Recovered,see nurse note,0-17
+133,3.0,Male,2025-03-20,False,True,False,False,Negative,No,False,Recovered,follow up needed,0-17
+134,13.0,Unknown,2025-04-04,,True,True,,Positive,Yes,True,Hospitalized,,0-17
+135,24.0,Unknown,2025-03-11,False,True,False,True,Negative,Unknown,False,Deceased,,18-39
+136,58.0,Female,2025-04-04,True,False,False,True,Not reported,Unknown,,Not reported,traveled recently,40-64
+137,68.0,Female,2025-03-11,,False,True,True,Not reported,Unknown,False,Recovered,,65+
+138,67.0,Male,2025-03-19,False,True,False,,Positive,Unknown,True,Hospitalized,unsure of onset date,65+
+139,45.0,Male,2025-03-27,False,,True,False,Pending,Yes,,Hospitalized,,40-64
+140,41.0,Male,2025-04-15,True,False,False,True,Positive,Unknown,False,Not reported,unsure of onset date,40-64
+141,79.0,Male,2025-03-06,True,False,False,,Pending,Yes,,Hospitalized,follow up needed,65+
+142,16.0,Male,2025-03-16,True,,False,True,Negative,Unknown,False,Recovered,,0-17
+143,81.0,Unknown,2025-04-06,True,False,True,False,Positive,Yes,,Hospitalized,household contact positive,65+
+144,54.0,Female,2025-04-12,True,,True,True,Positive,Unknown,True,Recovered,,40-64
+145,50.0,Male,2025-03-17,True,True,True,True,Negative,No,True,Recovered,,40-64
+146,43.0,Female,2025-03-03,,True,False,False,Not reported,No,False,Hospitalized,,40-64
+147,59.0,Male,2025-03-19,True,False,True,True,Positive,Yes,True,Recovered,unsure of onset date,40-64
+148,33.0,Male,2025-04-11,True,True,True,True,Positive,Yes,,Not reported,,18-39
+149,57.0,Female,2025-03-22,False,False,True,,Positive,Yes,True,Recovered,,40-64
+150,78.0,Female,2025-04-04,True,True,True,True,Positive,Unknown,True,Recovered,,65+
